@@ -9,12 +9,14 @@ import './topbar.css';
  */
 export const Topbar = ({ activeId, onToggleTheme, scrolled }) => {
   const { t, locale, toggleLocale } = useI18n();
+  const targetLocale = locale === 'fr' ? 'EN' : 'FR';
+  const languageLabel = `${targetLocale} ${t('a11y.switchLanguage')}`;
 
   return (
     <header className={`topbar ${scrolled ? 'topbar--scrolled' : ''}`.trim()}>
       <div className="container topbar__inner">
-        <a href="#hero" className="topbar__logo" aria-label={author.name}>
-          <span className="topbar__logo-mark">{author.initials}</span>
+        <a href="#hero" className="topbar__logo" aria-label={`${author.initials} ${author.shortName}`}>
+          <span className="topbar__logo-mark">{author.initials}</span>{' '}
           <span className="topbar__logo-text">{author.shortName}</span>
         </a>
 
@@ -39,11 +41,11 @@ export const Topbar = ({ activeId, onToggleTheme, scrolled }) => {
             type="button"
             className="topbar__action"
             onClick={toggleLocale}
-            aria-label={t('a11y.switchLanguage')}
-            title={t('a11y.switchLanguage')}
+            aria-label={languageLabel}
+            title={languageLabel}
           >
             <Icon name="globe" />
-            <span className="topbar__action-label">{locale === 'fr' ? 'EN' : 'FR'}</span>
+            <span className="topbar__action-label">{targetLocale}</span>
           </button>
 
           <button

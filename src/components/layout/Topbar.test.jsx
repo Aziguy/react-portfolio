@@ -19,7 +19,7 @@ describe('<Topbar />', () => {
     const user = userEvent.setup();
     setup();
 
-    await user.click(screen.getByRole('button', { name: 'Switch to English' }));
+    await user.click(screen.getByRole('button', { name: /Switch to English/ }));
 
     expect(screen.getByRole('link', { name: 'About' })).toBeInTheDocument();
     expect(document.documentElement.lang).toBe('en');
