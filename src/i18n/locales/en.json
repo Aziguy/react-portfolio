@@ -58,6 +58,8 @@
     "featured": "Featured",
     "demo": "Live demo",
     "code": "Source code",
+    "docs": "Documentation",
+    "private": "Private code",
     "empty": "No project in this category.",
     "viewAll": "All my repositories on GitHub",
     "countLabel": "{count} project(s) shown"

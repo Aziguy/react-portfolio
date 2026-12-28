@@ -1,5 +1,17 @@
 # Journal des changements
 
+## 2026-12-28 : nouveaux projets
+
+Compte rendu : [`sessions/2026-12-28-projets.md`](sessions/2026-12-28-projets.md).
+
+### Ajouté
+- Projets Sodalia, Mfoundi Mall en ligne, Gîte de Gayragues, Comégusto, Thème Hugo
+  Portfolio et Covid19 MapViz.
+- Champs `docs` (bouton « Documentation ») et `private` (mention « Code privé »).
+
+### Modifié
+- EDA Google Play Store : démo en ligne, résumé et pile technique.
+
 ## 2026-12-28 : certification PCAT
 
 Compte rendu : [`sessions/2026-12-28-certification-pcat.md`](sessions/2026-12-28-certification-pcat.md).

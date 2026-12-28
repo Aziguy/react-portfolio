@@ -82,6 +82,18 @@ export const Projects = () => {
                     {t('projects.demo')}
                   </a>
                 )}
+                {project.docs && (
+                  <a
+                    href={project.docs}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn btn--sm btn--primary"
+                  >
+                    <Icon name="external" />
+                    {t('projects.docs')}
+                  </a>
+                )}
+                {project.private && <span className="badge">{t('projects.private')}</span>}
                 {project.repo && (
                   <a
                     href={project.repo}

@@ -9,6 +9,8 @@
  *   stack: string[],
  *   repo?: string,
  *   demo?: string,
+ *   docs?: string,
+ *   private?: boolean,
  *   featured?: boolean,
  *   year: number
  * }} Project
@@ -48,6 +50,56 @@ export const projects = [
     year: 2026,
   },
   {
+    slug: 'sodalia',
+    title: { fr: 'Sodalia', en: 'Sodalia' },
+    summary: {
+      fr: "PWA de gestion associative pensée pour les associations de diaspora : carte de membre numérique à QR code signé, cotisations tracées, caisses et vie associative. L'encaissement et le scan fonctionnent sans réseau, sans doublon à la synchronisation.",
+      en: 'Association management PWA designed for diaspora communities: digital membership card with a signed QR code, tracked dues, cash accounts and community life. Payment recording and scanning work offline, with no duplicates on sync.',
+    },
+    category: 'web',
+    stack: ['TypeScript', 'NestJS', 'React', 'PostgreSQL', 'PWA'],
+    private: true,
+    year: 2026,
+  },
+  {
+    slug: 'mfoundi-mall',
+    title: { fr: 'Mfoundi Mall en ligne', en: 'Mfoundi Mall Online' },
+    summary: {
+      fr: "Place de marché des boutiques du Mfoundi Mall (Yaoundé) : panier multi-boutiques, réservations, prix en FCFA et paiement sur place en espèces ou Mobile Money. Interface bilingue, installable, avec espaces client, commerçant et administration.",
+      en: 'Marketplace for the shops of Mfoundi Mall (Yaoundé): multi-shop cart, bookings, prices in CFA francs and on-site payment in cash or Mobile Money. Bilingual, installable interface with customer, merchant and admin areas.',
+    },
+    category: 'web',
+    stack: ['Python', 'Django', 'HTMX', 'Tailwind CSS', 'PWA'],
+    repo: 'https://github.com/Aziguy/fleaMarketOnline',
+    demo: 'https://aziguy.github.io/fleaMarketOnline/',
+    year: 2026,
+  },
+  {
+    slug: 'gite-gayragues',
+    title: { fr: 'Gîte de Gayragues', en: 'Gayragues Holiday Cottage' },
+    summary: {
+      fr: "Plateforme de réservation et de gestion pour gîtes et chambres d'hôtes : site vitrine, disponibilités en temps réel, devis instantané, paiement sur place ou en ligne, assistante IA et tableau de bord d'administration.",
+      en: 'Booking and management platform for holiday cottages and guest rooms: showcase site, real-time availability, instant quotes, on-site or online payment, AI assistant and admin dashboard.',
+    },
+    category: 'web',
+    stack: ['Next.js', 'React', 'TypeScript', 'PostgreSQL', 'Playwright'],
+    private: true,
+    year: 2026,
+  },
+  {
+    slug: 'comegusto',
+    title: { fr: 'Comégusto', en: 'Comégusto' },
+    summary: {
+      fr: "Recettes chiffrées avec de vrais prix, garde-manger anti-gaspi et listes de courses comparées entre enseignes, grâce aux données ouvertes d'Open Food Facts, Open Prices et de l'ADEME.",
+      en: 'Recipes costed with real prices, a food-waste-aware pantry and shopping lists compared across stores, powered by open data from Open Food Facts, Open Prices and ADEME.',
+    },
+    category: 'web',
+    stack: ['Python', 'Django', 'HTMX', 'Tailwind CSS', 'API REST'],
+    repo: 'https://github.com/Aziguy/reaco_updated',
+    docs: 'https://aziguy.github.io/reaco_updated/',
+    year: 2026,
+  },
+  {
     slug: 'leguide-pc-config',
     title: { fr: 'Configurateur PC LeGuide', en: 'LeGuide PC Configurator' },
     summary: {
@@ -83,6 +135,19 @@ export const projects = [
     stack: ['React', 'TypeScript', 'Vite', 'Tailwind CSS', 'Playwright'],
     repo: 'https://github.com/Aziguy/interactive-resume-template',
     demo: 'https://aziguy.github.io/interactive-resume-template/',
+    year: 2026,
+  },
+  {
+    slug: 'hugo-portfolio-theme',
+    title: { fr: 'Thème Hugo Portfolio', en: 'Hugo Portfolio Theme' },
+    summary: {
+      fr: "Thème Hugo bilingue pour portfolio, CV et blog : sections à la carte, CSS natif, JavaScript sans dépendance, mode sombre, couleurs au choix du visiteur, SEO JSON-LD et accessibilité WCAG AA.",
+      en: 'Bilingual Hugo theme for portfolio, resume and blog: composable sections, native CSS, dependency-free JavaScript, dark mode, visitor-selectable colours, JSON-LD SEO and WCAG AA accessibility.',
+    },
+    category: 'web',
+    stack: ['Hugo', 'JavaScript', 'CSS', 'SEO'],
+    repo: 'https://github.com/Aziguy/hugo-portfolio-theme',
+    demo: 'https://aziguy.github.io/hugo-portfolio-theme/',
     year: 2026,
   },
   {
@@ -213,12 +278,26 @@ export const projects = [
     slug: 'playstore-eda',
     title: { fr: 'EDA Google Play Store', en: 'Google Play Store EDA' },
     summary: {
-      fr: 'Analyse exploratoire et modélisation par apprentissage automatique du jeu de données Google Play Store, restituées dans une application Streamlit interactive.',
-      en: 'Exploratory data analysis and machine learning modelling on the Google Play Store dataset, delivered through an interactive Streamlit application.',
+      fr: "Analyse exploratoire et apprentissage automatique sur le jeu de données Google Play Store : tableau de bord interactif, prédiction de note et analyse de sentiment exécutées dans le navigateur, plus une application Streamlit.",
+      en: 'Exploratory data analysis and machine learning on the Google Play Store dataset: interactive dashboard, rating prediction and sentiment analysis running in the browser, plus a Streamlit application.',
     },
     category: 'data',
-    stack: ['Python', 'Pandas', 'Machine Learning', 'Streamlit'],
+    stack: ['Python', 'Pandas', 'scikit-learn', 'JavaScript', 'Streamlit'],
     repo: 'https://github.com/Aziguy/DataScienceEDA',
+    demo: 'https://aziguy.github.io/DataScienceEDA/',
+    year: 2020,
+  },
+  {
+    slug: 'covid19-mapviz',
+    title: { fr: 'Covid19 MapViz', en: 'Covid19 MapViz' },
+    summary: {
+      fr: "Tableau de bord mondial de la COVID-19 : cartes Folium générées en Python, dashboard web multipage alimenté par l'API publique disease.sh, comparaison de pays et mode hors ligne.",
+      en: 'Worldwide COVID-19 dashboard: Folium maps generated in Python, a multi-page web dashboard fed by the public disease.sh API, country comparison and offline mode.',
+    },
+    category: 'data',
+    stack: ['Python', 'Folium', 'Pandas', 'JavaScript'],
+    repo: 'https://github.com/Aziguy/Covid19_MapViz',
+    demo: 'https://aziguy.github.io/Covid19_MapViz/',
     year: 2020,
   },
 ];

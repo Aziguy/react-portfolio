@@ -58,6 +58,8 @@
     "featured": "Mis en avant",
     "demo": "Voir la démo",
     "code": "Code source",
+    "docs": "Documentation",
+    "private": "Code privé",
     "empty": "Aucun projet dans cette catégorie.",
     "viewAll": "Tous mes dépôts sur GitHub",
     "countLabel": "{count} projet(s) affiché(s)"

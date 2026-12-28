@@ -20,10 +20,12 @@ describe('projets', () => {
     projects.forEach((project) => expect(projectCategories).toContain(project.category));
   });
 
-  it('expose au moins un lien en HTTPS par projet', () => {
+  it('expose au moins un lien en HTTPS par projet non privé', () => {
     projects.forEach((project) => {
-      const links = [project.repo, project.demo].filter((link) => typeof link === 'string');
-      expect(links.length, project.slug).toBeGreaterThan(0);
+      const links = [project.repo, project.demo, project.docs].filter(
+        (link) => typeof link === 'string',
+      );
+      if (!project.private) expect(links.length, project.slug).toBeGreaterThan(0);
       links.forEach((link) => expect(isHttps(link), link).toBe(true));
     });
   });
