@@ -1,5 +1,13 @@
 # Journal des changements
 
+## 2026-12-28 : certification PCAT
+
+Compte rendu : [`sessions/2026-12-28-certification-pcat.md`](sessions/2026-12-28-certification-pcat.md).
+
+### Ajouté
+- Certification **PCAT – Certified Associate Tester with Python** (Python Institute,
+  obtenue le 27 décembre 2026).
+
 ## 2026-10-30 : mises à jour des dépendances
 
 Compte rendu : [`sessions/2026-10-30-dependances.md`](sessions/2026-10-30-dependances.md).

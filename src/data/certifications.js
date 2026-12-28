@@ -1,5 +1,6 @@
 import GitHubFoundations from '../assets/GitHub Foundations.png';
 import ScrumFoundationProfessional from '../assets/Scrum Foundation Professional.png';
+import PCAT from '../assets/PCAT.png';
 import PCEP from '../assets/PCEP.png';
 import EnglishForIT2 from '../assets/English for IT 2.png';
 import PythonEssentials2 from '../assets/Python Essentials 2.png';
@@ -39,6 +40,12 @@ export const certifications = [
     title: 'Azure Data Fundamentals (DP-900)',
     issuer: 'Microsoft',
     link: 'https://www.credly.com/badges/f49ba79d-7fbe-4c90-8679-9bff138582da',
+  },
+  {
+    image: PCAT,
+    title: 'PCAT – Certified Associate Tester with Python',
+    issuer: 'Python Institute',
+    link: 'https://www.credly.com/badges/3ee376c4-6e3c-447f-932a-c9869fa23fb7',
   },
   {
     image: PCEP,
