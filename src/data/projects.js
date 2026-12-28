@@ -84,7 +84,7 @@ export const projects = [
     category: 'web',
     stack: ['Next.js', 'React', 'TypeScript', 'PostgreSQL', 'Playwright'],
     private: true,
-    year: 2026,
+    year: 2024,
   },
   {
     slug: 'comegusto',
@@ -97,7 +97,7 @@ export const projects = [
     stack: ['Python', 'Django', 'HTMX', 'Tailwind CSS', 'API REST'],
     repo: 'https://github.com/Aziguy/reaco_updated',
     docs: 'https://aziguy.github.io/reaco_updated/',
-    year: 2026,
+    year: 2021,
   },
   {
     slug: 'leguide-pc-config',
@@ -148,7 +148,7 @@ export const projects = [
     stack: ['Hugo', 'JavaScript', 'CSS', 'SEO'],
     repo: 'https://github.com/Aziguy/hugo-portfolio-theme',
     demo: 'https://aziguy.github.io/hugo-portfolio-theme/',
-    year: 2026,
+    year: 2025,
   },
   {
     slug: 'arwyp',

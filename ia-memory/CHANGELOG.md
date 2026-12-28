@@ -11,6 +11,7 @@ Compte rendu : [`sessions/2026-12-28-projets.md`](sessions/2026-12-28-projets.md
 
 ### Modifié
 - EDA Google Play Store : démo en ligne, résumé et pile technique.
+- Années corrigées : Gîte de Gayragues (2024), Comégusto (2021), Thème Hugo Portfolio (2025).
 
 ## 2026-12-28 : certification PCAT
 
